@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "992691967501",
+    "firebase_url": "https://rowithphone-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "rowithphone",
+    "storage_bucket": "rowithphone.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992691967501:android:42fdd69141000261d9e744",
+        "android_client_info": {
+          "package_name": "com.rutilantech.iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6zldqry6JwXtYPJSxkJyhl4orpBShCRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
